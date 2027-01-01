@@ -1,0 +1,48 @@
+name: GitHub dashboard
+
+on:
+  schedule:
+    - cron: '23 19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/dashboard.yml'
+
+permissions:
+  contents: write
+
+concurrency: profile-dashboard
+
+jobs:
+  refresh:
+    if: github.repository == 'Mahaveerjain-18/Mahaveerjain-18' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Draw desktop and mobile activity charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/dashboard.py
+
+      - name: Publish the charts on their own branch
+        run: |
+          mv assets/dashboard{,-mobile}.svg "$RUNNER_TEMP/"
+          branch=$(git ls-remote --heads origin refs/heads/dashboard)
+          if [ -n "$branch" ]; then
+            git fetch --depth=1 origin refs/heads/dashboard
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan dashboard
+          fi
+          mv "$RUNNER_TEMP"/dashboard{,-mobile}.svg .
+          git add -- dashboard.svg dashboard-mobile.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public GitHub activity'
+          git push origin HEAD:refs/heads/dashboard
