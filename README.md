@@ -23,25 +23,13 @@
 <p align="center"><img width="284" src="./assets/projects.png" alt="Featured projects"></p>
 
 <p align="center">
-  <a href="https://github.com/Mahaveerjain-18/folio-drive-rag"><picture>
-    <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/main/assets/folio-mobile.png">
-    <img width="49%" src="./assets/folio.png" alt="Folio — Ask questions about your files and read the cited passages. Python and FastAPI.">
-  </picture></a>
-  <a href="https://github.com/Mahaveerjain-18/voyageai"><picture>
-    <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/main/assets/voyage-mobile.png">
-    <img width="49%" src="./assets/voyage.png" alt="VoyageAI — Plan trips around your dates and budget. Next.js and TypeScript.">
-  </picture></a>
+  <a href="https://github.com/Mahaveerjain-18/folio-drive-rag"><picture><source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/main/assets/folio-mobile.png"><img width="49%" src="./assets/folio.png" alt="Folio — Ask questions about your files and read the cited passages. Python and FastAPI."></picture></a>
+  <a href="https://github.com/Mahaveerjain-18/voyageai"><picture><source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/main/assets/voyage-mobile.png"><img width="49%" src="./assets/voyage.png" alt="VoyageAI — Plan trips around your dates and budget. Next.js and TypeScript."></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mahaveerjain-18/n8n-sales-rag"><picture>
-    <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/main/assets/aaplaswad-mobile.png">
-    <img width="49%" src="./assets/aaplaswad.png" alt="AaplaSwad — Turn restaurant orders into nightly sales reports. Python and n8n.">
-  </picture></a>
-  <a href="https://github.com/Mahaveerjain-18/AdalatAI"><picture>
-    <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/main/assets/adalat-mobile.png">
-    <img width="49%" src="./assets/adalat.png" alt="AdalatAI — Explore Indian law in plain language. React and JavaScript.">
-  </picture></a>
+  <a href="https://github.com/Mahaveerjain-18/n8n-sales-rag"><picture><source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/main/assets/aaplaswad-mobile.png"><img width="49%" src="./assets/aaplaswad.png" alt="AaplaSwad — Turn restaurant orders into nightly sales reports. Python and n8n."></picture></a>
+  <a href="https://github.com/Mahaveerjain-18/AdalatAI"><picture><source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/main/assets/adalat-mobile.png"><img width="49%" src="./assets/adalat.png" alt="AdalatAI — Explore Indian law in plain language. React and JavaScript."></picture></a>
 </p>
 
 <picture>
