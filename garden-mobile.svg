@@ -1,0 +1,577 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="683" viewBox="0 0 550 683" role="img" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title>Contribution garden · 246 contributions across 66 days</title>
+<desc>28 Dec 2025 – 2 Jan 2027. Each tile is a day, from Sunday to Saturday. Sprouts indicate one to three contributions, yellow flowers four to nine, and pink flowers ten or more.</desc>
+
+<defs>
+  <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".25">
+    <stop stop-color="#fffcec"/><stop offset=".46" stop-color="#ecfbf7"/><stop offset="1" stop-color="#abe5ff"/>
+  </linearGradient>
+  <rect id="day0" width="13.7" height="13.7" x="-6.85" y="-6.85" rx="3.4" fill="#285048"/>
+  <g id="day1" fill="#83e2b8">
+    <use href="#day0"/>
+    <path d="M-.8 5Q.1 -6 7 -5Q6 2 .7 2L.8 6H-1Q-.6 1 -6 -1Q-1 -3 -.8 5Z"/>
+    <path d="M0 2Q-6 4-7-3Q-1-4 0 2"/>
+  </g>
+  <g id="day2" fill="#b8ef60">
+    <use href="#day0"/>
+    <path d="M0-7Q5-3 .8 1L.8 3Q2-2 7-2Q7 5 1 5V7H-1V5Q-7 5-7-2Q-2-2-.8 3V1Q-5-3 0-7Z"/>
+  </g>
+  <g id="day3">
+    <use href="#day0"/>
+    <path d="M0-4C3-10 8-4 4-1C11 1 6 7 2 4C1 11-6 7-4 3C-11 4-8-4-4-2C-7-8-1-9 0-4Z" fill="#ffdb47"/>
+    <circle r="2.4" fill="#aa551d"/>
+  </g>
+  <g id="day4">
+    <use href="#day0"/>
+    <path d="M0-5C5-11 9-4 5 0C11 5 4 9 0 5C-5 11-9 4-5 0C-11-5-4-9 0-5Z" fill="#ff8bb3"/>
+    <circle r="3.2" fill="#fff4c1"/>
+  </g>
+</defs>
+<style>
+  .tile:hover { outline: 1.5px solid #fffde8 }
+  @media (prefers-reduced-motion: no-preference) {
+    .hover { animation: hover 4.8s ease-in-out infinite }
+    .wings { animation: flap .19s ease-in-out infinite alternate }
+    .blink { animation: blink 5.4s linear infinite; transform-origin: 0 -7px }
+    .peek { animation: peek 8s ease-in-out infinite }
+    .drift { animation: drift 11s ease-in-out infinite alternate }
+    .sun-rays { animation: turn 48s linear infinite }
+    .bloom { animation: bloom 7s ease-in-out infinite }
+  }
+  @keyframes hover {
+    0%,100% {transform:translate(0,0)}
+    28% {transform:translate(13px,-9px)}
+    62% {transform:translate(24px,6px)}
+    86% {transform:translate(4px,9px)}
+  }
+  @keyframes flap { to { transform:scaleY(.62) } }
+  @keyframes blink { 0%,42%,46%,100% {transform:scaleY(1)} 44% {transform:scaleY(.08)} }
+  @keyframes peek { 0%,62%,90%,100% {transform:translateY(0)} 71%,80% {transform:translateY(19px)} }
+  @keyframes drift { to {transform:translateX(-17px)} }
+  @keyframes turn { to {transform:rotate(360deg)} }
+  @keyframes bloom { 0%,86%,100% {transform:scale(1)} 93% {transform:scale(1.13)} }
+</style>
+
+<clipPath id="frame"><rect x="2" y="2" width="544" height="677" rx="24"/></clipPath>
+<g clip-path="url(#frame)">
+<rect width="550" height="264" fill="url(#sky)"/>
+<g transform="translate(0 108)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 156" width="550" height="156"
+     stroke="#141925" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="daisy">
+      <path d="M0 27Q-1 12 0 0M-1 23Q-13 24 -14 13Q-3 13 -1 23M0 18Q3 10 12 10Q12 18 0 18" fill="#97e642"/>
+      <path d="M0-6C6-20 16-9 8-3C25-3 18 12 7 6C11 20-4 19-3 8C-15 17-20 3-9 1C-23-7-8-15 0-6Z" fill="currentColor"/>
+      <circle r="5" fill="#ffcb2f"/>
+    </g>
+    <g id="leafy">
+      <path d="M0 0Q-26 1-35-22Q-12-24-4-9Q-17-30 0-44Q17-30 7-10Q18-32 32-28Q32-3 0 0" fill="#6ccb73"/>
+      <path d="M0-3L-19-14M0-4V-27M3-3L21-18" fill="none" stroke="#235541" stroke-width="2.2"/>
+    </g>
+    <g id="fence">
+      <path d="M-8 1V-36L0-44L8-36V1Z" fill="#ffdb9b"/>
+      <path d="M-3-29V-18" stroke="#cd9265" stroke-width="2"/>
+    </g>
+    <g id="cloud">
+      <path d="M0 0C-13 0-12-18 6-17C9-38 42-42 49-21Q61-24 66-11C88-14 87 1 75 1Z" fill="#fffdf3" stroke="#769aae" stroke-width="1.9"/>
+    </g>
+    <path id="glint" d="M0-10Q1-1 9 0Q0 2 0 10Q-1 2-9 0Q-1-1 0-10Z" fill="#ffdb42" stroke-width="2"/>
+  </defs>
+  <!-- Sky, sun and rolling hills -->
+  <g class="drift">
+    <use href="#cloud" transform="translate(248 33) scale(.68)"/>
+    <use href="#cloud" transform="translate(492 66) scale(.83)"/>
+  </g>
+  <g transform="translate(427 64) rotate(11)">
+    <path class="sun-rays" d="M0-45V-54M23-39L29-48M40-23L50-30M46 0H56M40 23L50 30M23 39L29 48M0 45V55M-23 39L-29 48M-40 23L-50 30M-45 0H-55M-40-23L-50-30M-23-39L-29-48" fill="none" stroke-width="4"/>
+    <path d="M1-37C50-35 51 38 0 38C-51 38-49-38 1-37Z" fill="#ffcf36" stroke-width="3.5"/>
+    <path d="M-33-9H33M-30-9Q-30 16-10 6Q-6 4-4-9ZM4-9Q5 12 23 6Q29 4 30-9Z" fill="#161c29" stroke-width="4"/>
+    <path d="M-22-4L-26 0M-15-4L-21 2M14-4L10 0M21-4L15 2" stroke="white" stroke-width="2.6"/>
+    <path d="M-9 15Q0 26 10 14" fill="none" stroke-width="3.5"/>
+    <path d="M-25 14L-21 14M21 14L25 14" stroke="#ff8464" stroke-width="6"/>
+  </g>
+  <use href="#cloud" transform="translate(352 101) scale(.62)"/>
+  <path d="M96 150Q205 32 320 120Q394 143 442 107T568 94V161H97Z" fill="#8cda9c" stroke="#295942" stroke-width="2.5"/>
+  <path d="M-9 157Q5 132 95 119T264 155Q364 78 423 119T570 101V170H-9Z" fill="#b5e778" stroke="#295942" stroke-width="2.8"/>
+  <g fill="none" stroke="#45915d" stroke-width="2.4">
+    <path d="M72 131L77 135L82 129M157 127L160 131L166 124M370 119L374 124L377 119M508 99L511 104L516 98"/>
+  </g>
+  <g transform="translate(449 136) rotate(-8)" stroke-width="2.6">
+    <use href="#fence"/><use href="#fence" x="30"/><use href="#fence" x="60"/><use href="#fence" x="90"/>
+    <path d="M-24-24H120V-14H-24Z" fill="#ffd59b"/>
+    <path d="M-1-19H0M29-19H30M59-19H60M89-19H90" stroke-width="3.6"/>
+  </g>
+  <!-- Hand-drawn flight trail and hovering bee -->
+  <path d="M51 66C80 101 131 59 110 41C93 26 76 51 99 66Q131 87 163 58" fill="none" stroke-width="2.5" stroke-dasharray="5 7"/>
+  <g class="hover">
+    <g transform="translate(191 49) rotate(-18)">
+      <g class="wings" fill="#fffefa" stroke-width="2.6">
+        <path d="M-4-8C-38-18-14-43-4-12C-4-43 19-28 1-9Z"/>
+      </g>
+      <path d="M-15-3L-24 0L-15 4M12-9Q11-17 17-18M16-6Q22-13 25-11" fill="none" stroke-width="2.4"/>
+      <path d="M-17 0C-17-17 19-18 19 0C19 19-17 17-17 0Z" fill="#ffd246"/>
+      <path d="M-10-9Q-14 1-9 10M0-11Q-5 0 0 12" fill="none" stroke-width="5"/>
+      <circle cx="11" cy="-2" r="2.2" stroke="none" fill="#111722"/>
+      <circle cx="9" cy="4" r="3" fill="#ff765d" stroke="none"/>
+    </g>
+  </g>
+  <use href="#glint" x="39" y="32"/><use href="#glint" transform="translate(223 83) scale(.7)"/>
+  <use href="#glint" transform="translate(347 44) scale(.78)"/>
+  <!-- Curious cat peeking over the edge -->
+  <g transform="translate(280 116)">
+    <g class="peek">
+      <path d="M-60 29Q-68 7-56-13L-54-55Q-52-64-44-58L-21-40Q0-45 20-40L47-59Q53-63 54-54L55-13Q69 12 53 34L-57 36Z" fill="#232735" stroke-width="4"/>
+      <path d="M-45-45L-45-24L-31-34ZM44-45L44-24L31-34Z" fill="#ffafad" stroke="none"/>
+      <g class="blink" stroke-width="2.3">
+        <ellipse cx="-23" cy="-7" rx="15" ry="17" fill="#fffcdf"/>
+        <ellipse cx="23" cy="-7" rx="15" ry="17" fill="#fffcdf"/>
+        <g fill="#11131b" stroke="none">
+          <ellipse cx="-28" cy="-10" rx="7.4" ry="10.8"/><ellipse cx="18" cy="-10" rx="7.4" ry="10.8"/>
+          <circle cx="-30" cy="-14" r="2.5" fill="white"/><circle cx="16" cy="-14" r="2.5" fill="white"/>
+        </g>
+      </g>
+      <path d="M-5 6H5L0 11Z" fill="#ffafb1" stroke="#ffafb1" stroke-width="2"/>
+      <path d="M0 11Q-4 19-11 13M0 11Q4 19 11 13M-47 4L-72-2M-48 11L-73 14M47 4L70-3M48 11L74 14" fill="none" stroke="#fff5dc" stroke-width="2.6"/>
+      <path d="M-36 11L-32 10M36 11L32 10" stroke="#ffafa6" stroke-width="5"/>
+    </g>
+  </g>
+  <use href="#leafy" transform="translate(32 154) scale(.66)"/>
+  <use href="#leafy" transform="translate(163 150) scale(.94)"/>
+  <use href="#leafy" transform="translate(372 153) scale(.68)"/>
+  <use href="#leafy" transform="translate(466 153) scale(.86)"/>
+  <use href="#leafy" transform="translate(525 156) scale(1.1)"/>
+  <use href="#daisy" transform="translate(104 116) rotate(-10) scale(.94)" color="#fffdf5"/>
+  <use href="#daisy" transform="translate(192 122) rotate(9) scale(.78)" color="#ff88a8"/>
+  <use href="#daisy" transform="translate(412 123) rotate(-7) scale(.9)" color="#fffdfa"/>
+  <use href="#daisy" transform="translate(492 110) rotate(4) scale(1.1)" color="#ff8c9f"/>
+</svg>
+</g>
+<g transform="translate(40 6)"><svg xmlns="http://www.w3.org/2000/svg" width="479" height="81" viewBox="-6 -58 479 81" aria-label="Contribution garden">
+<path d="M284 -11Q375 -20 466 -17L461 4L281 6Z" fill="#ffda44" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><g fill="#151c28" stroke="#151c28" stroke-width="0" stroke-linejoin="round" transform="translate(0 0) rotate(-1.6) scale(0.053423031262366444 -0.051)"><path transform="translate(0 0)" d="M439 747Q467 747 500 698Q533 648 533 616Q533 584 520 584Q514 584 495 588Q475 592 461 592Q411 592 344 528Q277 464 230 375Q182 286 182 221Q182 189 192 175Q202 160 228 160Q297 160 368 181Q439 202 485 224Q531 245 538 245Q544 245 551 234Q557 222 557 206Q557 172 503 126Q449 79 373 46Q296 13 234 13Q172 13 104 88Q35 163 35 231Q35 326 96 448Q157 569 254 658Q350 747 439 747Z"/>
+<path transform="translate(582 0)" d="M166 114Q220 138 260 211Q300 284 300 348Q300 412 282 436Q239 411 197 331Q154 251 154 191Q154 130 166 114ZM20 180Q20 305 98 417Q175 529 251 529Q327 529 379 476Q431 422 431 347Q431 271 395 193Q359 115 294 64Q229 12 155 12Q100 12 60 61Q20 110 20 180Z"/>
+<path transform="translate(1003 0)" d="M393 528Q445 528 485 482Q524 435 524 382Q524 297 497 205Q469 112 437 62Q404 12 371 12Q337 12 337 59Q337 95 370 204Q395 294 395 333Q395 372 385 372Q372 372 360 359Q347 346 339 336Q331 326 321 311Q310 295 303 283Q295 270 284 251Q272 231 265 219Q258 206 247 186Q154 12 101 12Q80 12 48 49Q16 85 16 102Q16 113 31 150Q45 186 52 206Q58 225 63 247Q67 269 70 295Q73 320 75 334Q76 348 78 378Q87 508 94 522Q100 536 108 536Q146 536 181 505Q216 473 216 447Q216 385 184 269Q249 383 303 456Q356 528 393 528Z"/>
+<path transform="translate(1522 0)" d="M284 409Q276 382 261 334Q245 285 223 212Q200 139 200 135Q200 130 217 130Q233 130 295 153Q357 175 368 175Q393 175 393 141Q393 107 326 60Q259 12 186 12Q154 12 110 47Q66 82 66 118Q66 148 97 245Q127 341 138 377Q99 366 79 366Q59 366 37 394Q15 421 15 446Q15 478 170 500Q189 593 189 661Q189 691 219 691Q245 691 286 660Q326 628 326 598Q326 567 313 512Q361 514 386 514Q461 514 461 480Q461 458 418 443Q374 427 284 409Z"/>
+<path transform="translate(1938 0)" d="M80 359L74 472Q74 528 109 528Q129 528 149 513Q168 498 178 466Q212 496 253 515Q293 533 324 533Q397 533 397 498Q397 480 391 472Q384 463 381 459Q377 455 369 449Q360 442 356 439Q333 424 323 418Q278 390 246 351Q214 311 198 241Q171 126 146 70Q120 13 89 13Q57 13 42 43Q26 73 26 100Q26 126 46 179Q65 232 73 271Q80 309 80 359Z"/>
+<path transform="translate(2265 0)" d="M123 653Q123 679 147 707Q170 734 193 734Q215 734 246 680Q277 626 277 602Q277 577 261 564Q245 551 228 551Q199 551 161 589Q123 627 123 653ZM138 528Q173 528 201 488Q228 448 228 411Q228 392 194 275Q159 157 125 52Q113 13 76 13Q54 13 38 30Q21 46 21 73Q21 99 47 205Q72 310 86 385Q99 459 111 494Q122 528 138 528Z"/>
+<path transform="translate(2490 0)" d="M413 527Q459 527 501 476Q542 425 542 379Q542 333 521 271Q500 209 465 151Q430 93 377 53Q324 13 267 13Q209 13 136 68Q116 12 103 12Q82 12 50 47Q18 82 18 104Q18 126 51 248Q150 614 150 778Q150 808 179 808Q202 808 241 765Q280 721 280 683Q280 594 229 406Q343 527 413 527ZM251 128Q306 128 364 214Q421 300 421 383Q421 389 419 391Q416 392 405 392Q350 392 288 326Q225 260 177 161Q219 128 251 128Z"/>
+<path transform="translate(3022 0)" d="M376 503Q384 528 408 528Q432 528 464 487Q495 446 495 416Q495 405 449 269Q403 133 378 54Q364 12 331 12Q311 12 298 27Q284 41 284 72Q284 103 296 160Q193 12 132 12Q100 12 55 54Q10 95 10 134Q10 230 65 379Q119 528 167 528Q196 528 219 502Q241 476 241 445Q241 433 216 378Q140 213 140 145Q140 139 145 139Q160 139 202 187Q243 234 295 323Q346 411 376 503Z"/>
+<path transform="translate(3473 0)" d="M284 409Q276 382 261 334Q245 285 223 212Q200 139 200 135Q200 130 217 130Q233 130 295 153Q357 175 368 175Q393 175 393 141Q393 107 326 60Q259 12 186 12Q154 12 110 47Q66 82 66 118Q66 148 97 245Q127 341 138 377Q99 366 79 366Q59 366 37 394Q15 421 15 446Q15 478 170 500Q189 593 189 661Q189 691 219 691Q245 691 286 660Q326 628 326 598Q326 567 313 512Q361 514 386 514Q461 514 461 480Q461 458 418 443Q374 427 284 409Z"/>
+<path transform="translate(3889 0)" d="M123 653Q123 679 147 707Q170 734 193 734Q215 734 246 680Q277 626 277 602Q277 577 261 564Q245 551 228 551Q199 551 161 589Q123 627 123 653ZM138 528Q173 528 201 488Q228 448 228 411Q228 392 194 275Q159 157 125 52Q113 13 76 13Q54 13 38 30Q21 46 21 73Q21 99 47 205Q72 310 86 385Q99 459 111 494Q122 528 138 528Z"/>
+<path transform="translate(4114 0)" d="M166 114Q220 138 260 211Q300 284 300 348Q300 412 282 436Q239 411 197 331Q154 251 154 191Q154 130 166 114ZM20 180Q20 305 98 417Q175 529 251 529Q327 529 379 476Q431 422 431 347Q431 271 395 193Q359 115 294 64Q229 12 155 12Q100 12 60 61Q20 110 20 180Z"/>
+<path transform="translate(4535 0)" d="M393 528Q445 528 485 482Q524 435 524 382Q524 297 497 205Q469 112 437 62Q404 12 371 12Q337 12 337 59Q337 95 370 204Q395 294 395 333Q395 372 385 372Q372 372 360 359Q347 346 339 336Q331 326 321 311Q310 295 303 283Q295 270 284 251Q272 231 265 219Q258 206 247 186Q154 12 101 12Q80 12 48 49Q16 85 16 102Q16 113 31 150Q45 186 52 206Q58 225 63 247Q67 269 70 295Q73 320 75 334Q76 348 78 378Q87 508 94 522Q100 536 108 536Q146 536 181 505Q216 473 216 447Q216 385 184 269Q249 383 303 456Q356 528 393 528Z"/></g><g fill="#145937" stroke="#145937" stroke-width="0" stroke-linejoin="round" transform="translate(282 -3) rotate(-1.6) scale(0.06461086637298091 -0.053)"><path transform="translate(0 0)" d="M420 312Q435 295 435 271Q435 247 415 212Q390 152 371 63Q352 -26 334 -80Q315 -133 294 -171Q272 -209 235 -234Q198 -259 150 -259Q83 -259 30 -215Q-23 -171 -23 -140Q-23 -108 -6 -83Q11 -57 26 -57Q40 -57 54 -73Q67 -89 79 -108Q90 -126 109 -142Q128 -158 151 -158Q174 -158 193 -128Q212 -98 222 -63Q247 19 253 54Q185 12 143 12Q100 12 60 59Q20 105 20 147Q20 188 43 251Q65 313 101 376Q136 438 191 483Q245 528 300 528Q337 528 363 510Q389 491 401 460Q422 406 422 338Q422 328 420 312ZM143 151Q143 138 154 138Q183 138 248 191Q313 244 335 296L335 315Q335 380 323 394Q317 401 307 401Q259 401 201 300Q143 199 143 151Z"/>
+<path transform="translate(446 0)" d="M450 296Q468 280 468 267Q468 254 456 213Q444 172 440 150Q436 127 434 114Q431 101 430 94Q429 86 427 75Q424 64 423 58Q421 51 419 43Q416 34 413 30Q410 25 406 20Q400 12 386 12Q372 12 352 40Q331 68 321 108Q227 12 163 12Q120 12 70 60Q20 107 20 155Q20 202 63 290Q106 378 181 453Q255 528 328 528Q370 528 425 479Q480 430 480 390Q480 349 450 296ZM159 138Q199 138 266 193Q332 247 348 330Q349 342 365 344Q362 401 346 401Q306 401 257 349Q207 297 176 238Q144 179 144 151Q144 143 147 141Q149 138 159 138Z"/>
+<path transform="translate(921 0)" d="M80 359L74 472Q74 528 109 528Q129 528 149 513Q168 498 178 466Q212 496 253 515Q293 533 324 533Q397 533 397 498Q397 480 391 472Q384 463 381 459Q377 455 369 449Q360 442 356 439Q333 424 323 418Q278 390 246 351Q214 311 198 241Q171 126 146 70Q120 13 89 13Q57 13 42 43Q26 73 26 100Q26 126 46 179Q65 232 73 271Q80 309 80 359Z"/>
+<path transform="translate(1248 0)" d="M452 808Q476 808 515 765Q554 721 554 683Q554 664 519 525Q484 386 477 357Q397 12 360 12Q339 12 313 37Q287 62 287 86Q287 91 288 94Q188 12 145 12Q101 12 61 59Q20 105 20 143Q20 181 31 228Q41 274 63 326Q85 378 114 424Q142 469 183 499Q223 528 266 528Q330 528 371 463Q425 700 423 778Q423 808 452 808ZM157 139Q182 139 242 182Q301 225 330 291Q329 299 329 326Q329 353 311 377Q293 401 278 401Q248 401 221 369Q193 337 177 293Q143 200 143 152Q143 144 146 142Q148 139 157 139Z"/>
+<path transform="translate(1752 0)" d="M473 341Q473 292 407 253Q340 214 270 214Q200 214 155 224Q146 197 146 170Q146 143 155 132Q164 120 200 120Q275 120 329 134Q382 148 384 148Q425 148 425 121Q425 82 361 47Q296 12 212 12Q127 12 76 65Q25 118 25 191Q25 263 68 342Q110 421 174 475Q238 528 302 528Q365 528 419 466Q473 403 473 341ZM357 357Q357 367 336 386Q315 405 297 405Q278 405 249 379Q220 352 194 310Q203 309 220 309Q357 309 357 357Z"/>
+<path transform="translate(2205 0)" d="M393 528Q445 528 485 482Q524 435 524 382Q524 297 497 205Q469 112 437 62Q404 12 371 12Q337 12 337 59Q337 95 370 204Q395 294 395 333Q395 372 385 372Q372 372 360 359Q347 346 339 336Q331 326 321 311Q310 295 303 283Q295 270 284 251Q272 231 265 219Q258 206 247 186Q154 12 101 12Q80 12 48 49Q16 85 16 102Q16 113 31 150Q45 186 52 206Q58 225 63 247Q67 269 70 295Q73 320 75 334Q76 348 78 378Q87 508 94 522Q100 536 108 536Q146 536 181 505Q216 473 216 447Q216 385 184 269Q249 383 303 456Q356 528 393 528Z"/></g><path d="M34 8 Q161 -3 273 2 M76 11 Q179 4 215 6" fill="none" stroke="#3156ef" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
+</g>
+<text x="41" y="101" font-size="23" font-weight="800" fill="#193737" text-anchor="start">246 contributions</text>
+<text x="273" y="101" font-size="22" font-weight="650" fill="#24604e" text-anchor="start">·  66 active days</text>
+<rect y="254" width="550" height="429" fill="#102f2b"/>
+<path d="M0 254H550" stroke="#141925" stroke-width="3"/>
+<g transform="translate(240 254)" stroke="#141925" stroke-width="2.8"><path d="M-14 2C-14-15 14-15 14 2Q14 10 6 8Q0 12-6 8Q-14 10-14 2Z" fill="#fffbed"/><path d="M-5 8V2M5 8V2" stroke-linecap="round"/></g>
+<g transform="translate(320 254)" stroke="#141925" stroke-width="2.8"><path d="M-14 2C-14-15 14-15 14 2Q14 10 6 8Q0 12-6 8Q-14 10-14 2Z" fill="#fffbed"/><path d="M-5 8V2M5 8V2" stroke-linecap="round"/></g>
+<text x="73.2222" y="286" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Jan</text>
+<text x="155.444" y="286" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Feb</text>
+<text x="221.222" y="286" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Mar</text>
+<text x="287" y="286" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Apr</text>
+<text x="352.778" y="286" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">May</text>
+<text x="435" y="286" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Jun</text>
+<text x="58" y="328.94444444444446" font-size="16" font-weight="550" fill="#acd3c5" text-anchor="end">Mon</text>
+<text x="58" y="361.8333333333333" font-size="16" font-weight="550" fill="#acd3c5" text-anchor="end">Wed</text>
+<text x="58" y="394.72222222222223" font-size="16" font-weight="550" fill="#acd3c5" text-anchor="end">Fri</text>
+<g class="tile" transform="translate(79.22 307.00) scale(0.967)"><title>2025-12-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 323.44) scale(0.967)"><title>2025-12-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 339.89) scale(0.967)"><title>2025-12-30 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 356.33) scale(0.967)"><title>2025-12-31 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 372.78) scale(0.967)"><title>2026-01-01 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 389.22) scale(0.967)"><title>2026-01-02 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 405.67) scale(0.967)"><title>2026-01-03 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 307.00) scale(0.967)"><title>2026-01-04 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 323.44) scale(0.967)"><title>2026-01-05 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 339.89) scale(0.967)"><title>2026-01-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 356.33) scale(0.967)"><title>2026-01-07 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 372.78) scale(0.967)"><title>2026-01-08 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 389.22) scale(0.967)"><title>2026-01-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 405.67) scale(0.967)"><title>2026-01-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 307.00) scale(0.967)"><title>2026-01-11 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 323.44) scale(0.967)"><title>2026-01-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 339.89) scale(0.967)"><title>2026-01-13 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 356.33) scale(0.967)"><title>2026-01-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 372.78) scale(0.967)"><title>2026-01-15 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 389.22) scale(0.967)"><title>2026-01-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 405.67) scale(0.967)"><title>2026-01-17 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 307.00) scale(0.967)"><title>2026-01-18 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 323.44) scale(0.967)"><title>2026-01-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 339.89) scale(0.967)"><title>2026-01-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 356.33) scale(0.967)"><title>2026-01-21 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 372.78) scale(0.967)"><title>2026-01-22 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 389.22) scale(0.967)"><title>2026-01-23 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 405.67) scale(0.967)"><title>2026-01-24 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 307.00) scale(0.967)"><title>2026-01-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 323.44) scale(0.967)"><title>2026-01-26 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 339.89) scale(0.967)"><title>2026-01-27 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 356.33) scale(0.967)"><title>2026-01-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 372.78) scale(0.967)"><title>2026-01-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 389.22) scale(0.967)"><title>2026-01-30 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 405.67) scale(0.967)"><title>2026-01-31 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(161.44 307.00) scale(0.967)"><title>2026-02-01 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(161.44 323.44) scale(0.967)"><title>2026-02-02 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 339.89) scale(0.967)"><title>2026-02-03 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 356.33) scale(0.967)"><title>2026-02-04 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 372.78) scale(0.967)"><title>2026-02-05 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 389.22) scale(0.967)"><title>2026-02-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 405.67) scale(0.967)"><title>2026-02-07 · 3 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(177.89 307.00) scale(0.967)"><title>2026-02-08 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 323.44) scale(0.967)"><title>2026-02-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 339.89) scale(0.967)"><title>2026-02-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 356.33) scale(0.967)"><title>2026-02-11 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 372.78) scale(0.967)"><title>2026-02-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 389.22) scale(0.967)"><title>2026-02-13 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 405.67) scale(0.967)"><title>2026-02-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 307.00) scale(0.967)"><title>2026-02-15 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 323.44) scale(0.967)"><title>2026-02-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 339.89) scale(0.967)"><title>2026-02-17 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 356.33) scale(0.967)"><title>2026-02-18 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 372.78) scale(0.967)"><title>2026-02-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 389.22) scale(0.967)"><title>2026-02-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 405.67) scale(0.967)"><title>2026-02-21 · 4 contributions</title><g class="bloom" style="animation-delay:-0.56s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(210.78 307.00) scale(0.967)"><title>2026-02-22 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 323.44) scale(0.967)"><title>2026-02-23 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 339.89) scale(0.967)"><title>2026-02-24 · 3 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(210.78 356.33) scale(0.967)"><title>2026-02-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 372.78) scale(0.967)"><title>2026-02-26 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 389.22) scale(0.967)"><title>2026-02-27 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 405.67) scale(0.967)"><title>2026-02-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 307.00) scale(0.967)"><title>2026-03-01 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 323.44) scale(0.967)"><title>2026-03-02 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 339.89) scale(0.967)"><title>2026-03-03 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 356.33) scale(0.967)"><title>2026-03-04 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 372.78) scale(0.967)"><title>2026-03-05 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(227.22 389.22) scale(0.967)"><title>2026-03-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 405.67) scale(0.967)"><title>2026-03-07 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(243.67 307.00) scale(0.967)"><title>2026-03-08 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(243.67 323.44) scale(0.967)"><title>2026-03-09 · 3 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(243.67 339.89) scale(0.967)"><title>2026-03-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(243.67 356.33) scale(0.967)"><title>2026-03-11 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(243.67 372.78) scale(0.967)"><title>2026-03-12 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(243.67 389.22) scale(0.967)"><title>2026-03-13 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(243.67 405.67) scale(0.967)"><title>2026-03-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 307.00) scale(0.967)"><title>2026-03-15 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(260.11 323.44) scale(0.967)"><title>2026-03-16 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(260.11 339.89) scale(0.967)"><title>2026-03-17 · 6 contributions</title><g class="bloom" style="animation-delay:-0.88s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(260.11 356.33) scale(0.967)"><title>2026-03-18 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 372.78) scale(0.967)"><title>2026-03-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 389.22) scale(0.967)"><title>2026-03-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 405.67) scale(0.967)"><title>2026-03-21 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 307.00) scale(0.967)"><title>2026-03-22 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 323.44) scale(0.967)"><title>2026-03-23 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 339.89) scale(0.967)"><title>2026-03-24 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 356.33) scale(0.967)"><title>2026-03-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 372.78) scale(0.967)"><title>2026-03-26 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 389.22) scale(0.967)"><title>2026-03-27 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 405.67) scale(0.967)"><title>2026-03-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(293.00 307.00) scale(0.967)"><title>2026-03-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(293.00 323.44) scale(0.967)"><title>2026-03-30 · 4 contributions</title><g class="bloom" style="animation-delay:-1.04s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(293.00 339.89) scale(0.967)"><title>2026-03-31 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(293.00 356.33) scale(0.967)"><title>2026-04-01 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(293.00 372.78) scale(0.967)"><title>2026-04-02 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(293.00 389.22) scale(0.967)"><title>2026-04-03 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(293.00 405.67) scale(0.967)"><title>2026-04-04 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(309.44 307.00) scale(0.967)"><title>2026-04-05 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(309.44 323.44) scale(0.967)"><title>2026-04-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(309.44 339.89) scale(0.967)"><title>2026-04-07 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(309.44 356.33) scale(0.967)"><title>2026-04-08 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(309.44 372.78) scale(0.967)"><title>2026-04-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(309.44 389.22) scale(0.967)"><title>2026-04-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(309.44 405.67) scale(0.967)"><title>2026-04-11 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 307.00) scale(0.967)"><title>2026-04-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 323.44) scale(0.967)"><title>2026-04-13 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 339.89) scale(0.967)"><title>2026-04-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 356.33) scale(0.967)"><title>2026-04-15 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 372.78) scale(0.967)"><title>2026-04-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 389.22) scale(0.967)"><title>2026-04-17 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 405.67) scale(0.967)"><title>2026-04-18 · 16 contributions</title><g class="bloom" style="animation-delay:-1.20s"><use href="#day4"/></g></g>
+<g class="tile" transform="translate(342.33 307.00) scale(0.967)"><title>2026-04-19 · 15 contributions</title><g class="bloom" style="animation-delay:-1.28s"><use href="#day4"/></g></g>
+<g class="tile" transform="translate(342.33 323.44) scale(0.967)"><title>2026-04-20 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(342.33 339.89) scale(0.967)"><title>2026-04-21 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(342.33 356.33) scale(0.967)"><title>2026-04-22 · 4 contributions</title><g class="bloom" style="animation-delay:-1.28s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(342.33 372.78) scale(0.967)"><title>2026-04-23 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(342.33 389.22) scale(0.967)"><title>2026-04-24 · 3 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(342.33 405.67) scale(0.967)"><title>2026-04-25 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(358.78 307.00) scale(0.967)"><title>2026-04-26 · 10 contributions</title><g class="bloom" style="animation-delay:-1.36s"><use href="#day4"/></g></g>
+<g class="tile" transform="translate(358.78 323.44) scale(0.967)"><title>2026-04-27 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(358.78 339.89) scale(0.967)"><title>2026-04-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(358.78 356.33) scale(0.967)"><title>2026-04-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(358.78 372.78) scale(0.967)"><title>2026-04-30 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(358.78 389.22) scale(0.967)"><title>2026-05-01 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(358.78 405.67) scale(0.967)"><title>2026-05-02 · 10 contributions</title><g class="bloom" style="animation-delay:-1.36s"><use href="#day4"/></g></g>
+<g class="tile" transform="translate(375.22 307.00) scale(0.967)"><title>2026-05-03 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(375.22 323.44) scale(0.967)"><title>2026-05-04 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(375.22 339.89) scale(0.967)"><title>2026-05-05 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(375.22 356.33) scale(0.967)"><title>2026-05-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(375.22 372.78) scale(0.967)"><title>2026-05-07 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(375.22 389.22) scale(0.967)"><title>2026-05-08 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(375.22 405.67) scale(0.967)"><title>2026-05-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 307.00) scale(0.967)"><title>2026-05-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 323.44) scale(0.967)"><title>2026-05-11 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 339.89) scale(0.967)"><title>2026-05-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 356.33) scale(0.967)"><title>2026-05-13 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 372.78) scale(0.967)"><title>2026-05-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 389.22) scale(0.967)"><title>2026-05-15 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 405.67) scale(0.967)"><title>2026-05-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(408.11 307.00) scale(0.967)"><title>2026-05-17 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(408.11 323.44) scale(0.967)"><title>2026-05-18 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(408.11 339.89) scale(0.967)"><title>2026-05-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(408.11 356.33) scale(0.967)"><title>2026-05-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(408.11 372.78) scale(0.967)"><title>2026-05-21 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(408.11 389.22) scale(0.967)"><title>2026-05-22 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(408.11 405.67) scale(0.967)"><title>2026-05-23 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(424.56 307.00) scale(0.967)"><title>2026-05-24 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(424.56 323.44) scale(0.967)"><title>2026-05-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(424.56 339.89) scale(0.967)"><title>2026-05-26 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(424.56 356.33) scale(0.967)"><title>2026-05-27 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(424.56 372.78) scale(0.967)"><title>2026-05-28 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(424.56 389.22) scale(0.967)"><title>2026-05-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(424.56 405.67) scale(0.967)"><title>2026-05-30 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 307.00) scale(0.967)"><title>2026-05-31 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 323.44) scale(0.967)"><title>2026-06-01 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 339.89) scale(0.967)"><title>2026-06-02 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 356.33) scale(0.967)"><title>2026-06-03 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 372.78) scale(0.967)"><title>2026-06-04 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 389.22) scale(0.967)"><title>2026-06-05 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 405.67) scale(0.967)"><title>2026-06-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 307.00) scale(0.967)"><title>2026-06-07 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 323.44) scale(0.967)"><title>2026-06-08 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 339.89) scale(0.967)"><title>2026-06-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 356.33) scale(0.967)"><title>2026-06-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 372.78) scale(0.967)"><title>2026-06-11 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 389.22) scale(0.967)"><title>2026-06-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 405.67) scale(0.967)"><title>2026-06-13 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 307.00) scale(0.967)"><title>2026-06-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 323.44) scale(0.967)"><title>2026-06-15 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 339.89) scale(0.967)"><title>2026-06-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 356.33) scale(0.967)"><title>2026-06-17 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 372.78) scale(0.967)"><title>2026-06-18 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 389.22) scale(0.967)"><title>2026-06-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 405.67) scale(0.967)"><title>2026-06-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(490.33 307.00) scale(0.967)"><title>2026-06-21 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(490.33 323.44) scale(0.967)"><title>2026-06-22 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(490.33 339.89) scale(0.967)"><title>2026-06-23 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(490.33 356.33) scale(0.967)"><title>2026-06-24 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(490.33 372.78) scale(0.967)"><title>2026-06-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(490.33 389.22) scale(0.967)"><title>2026-06-26 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(490.33 405.67) scale(0.967)"><title>2026-06-27 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(506.78 307.00) scale(0.967)"><title>2026-06-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(506.78 323.44) scale(0.967)"><title>2026-06-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(506.78 339.89) scale(0.967)"><title>2026-06-30 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(506.78 356.33) scale(0.967)"><title>2026-07-01 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(506.78 372.78) scale(0.967)"><title>2026-07-02 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(506.78 389.22) scale(0.967)"><title>2026-07-03 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(506.78 405.67) scale(0.967)"><title>2026-07-04 · 0 contributions</title><use href="#day0"/></g>
+<text x="73.2222" y="449" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Jul</text>
+<text x="122.556" y="449" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Aug</text>
+<text x="204.778" y="449" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Sep</text>
+<text x="270.556" y="449" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Oct</text>
+<text x="352.778" y="449" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Nov</text>
+<text x="418.556" y="449" font-size="17" font-weight="600" fill="#d6f3df" text-anchor="start">Dec</text>
+<text x="58" y="491.94444444444446" font-size="16" font-weight="550" fill="#acd3c5" text-anchor="end">Mon</text>
+<text x="58" y="524.8333333333334" font-size="16" font-weight="550" fill="#acd3c5" text-anchor="end">Wed</text>
+<text x="58" y="557.7222222222222" font-size="16" font-weight="550" fill="#acd3c5" text-anchor="end">Fri</text>
+<g class="tile" transform="translate(79.22 470.00) scale(0.967)"><title>2026-07-05 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(79.22 486.44) scale(0.967)"><title>2026-07-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 502.89) scale(0.967)"><title>2026-07-07 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 519.33) scale(0.967)"><title>2026-07-08 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 535.78) scale(0.967)"><title>2026-07-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 552.22) scale(0.967)"><title>2026-07-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(79.22 568.67) scale(0.967)"><title>2026-07-11 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(95.67 470.00) scale(0.967)"><title>2026-07-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 486.44) scale(0.967)"><title>2026-07-13 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 502.89) scale(0.967)"><title>2026-07-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 519.33) scale(0.967)"><title>2026-07-15 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 535.78) scale(0.967)"><title>2026-07-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 552.22) scale(0.967)"><title>2026-07-17 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(95.67 568.67) scale(0.967)"><title>2026-07-18 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 470.00) scale(0.967)"><title>2026-07-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 486.44) scale(0.967)"><title>2026-07-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 502.89) scale(0.967)"><title>2026-07-21 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(112.11 519.33) scale(0.967)"><title>2026-07-22 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 535.78) scale(0.967)"><title>2026-07-23 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 552.22) scale(0.967)"><title>2026-07-24 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(112.11 568.67) scale(0.967)"><title>2026-07-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 470.00) scale(0.967)"><title>2026-07-26 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 486.44) scale(0.967)"><title>2026-07-27 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 502.89) scale(0.967)"><title>2026-07-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 519.33) scale(0.967)"><title>2026-07-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 535.78) scale(0.967)"><title>2026-07-30 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 552.22) scale(0.967)"><title>2026-07-31 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(128.56 568.67) scale(0.967)"><title>2026-08-01 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 470.00) scale(0.967)"><title>2026-08-02 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 486.44) scale(0.967)"><title>2026-08-03 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 502.89) scale(0.967)"><title>2026-08-04 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 519.33) scale(0.967)"><title>2026-08-05 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 535.78) scale(0.967)"><title>2026-08-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 552.22) scale(0.967)"><title>2026-08-07 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(145.00 568.67) scale(0.967)"><title>2026-08-08 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 470.00) scale(0.967)"><title>2026-08-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 486.44) scale(0.967)"><title>2026-08-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 502.89) scale(0.967)"><title>2026-08-11 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 519.33) scale(0.967)"><title>2026-08-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 535.78) scale(0.967)"><title>2026-08-13 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 552.22) scale(0.967)"><title>2026-08-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(161.44 568.67) scale(0.967)"><title>2026-08-15 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 470.00) scale(0.967)"><title>2026-08-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 486.44) scale(0.967)"><title>2026-08-17 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 502.89) scale(0.967)"><title>2026-08-18 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 519.33) scale(0.967)"><title>2026-08-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 535.78) scale(0.967)"><title>2026-08-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 552.22) scale(0.967)"><title>2026-08-21 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(177.89 568.67) scale(0.967)"><title>2026-08-22 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 470.00) scale(0.967)"><title>2026-08-23 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 486.44) scale(0.967)"><title>2026-08-24 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 502.89) scale(0.967)"><title>2026-08-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 519.33) scale(0.967)"><title>2026-08-26 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 535.78) scale(0.967)"><title>2026-08-27 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 552.22) scale(0.967)"><title>2026-08-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(194.33 568.67) scale(0.967)"><title>2026-08-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 470.00) scale(0.967)"><title>2026-08-30 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 486.44) scale(0.967)"><title>2026-08-31 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 502.89) scale(0.967)"><title>2026-09-01 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 519.33) scale(0.967)"><title>2026-09-02 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 535.78) scale(0.967)"><title>2026-09-03 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 552.22) scale(0.967)"><title>2026-09-04 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(210.78 568.67) scale(0.967)"><title>2026-09-05 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 470.00) scale(0.967)"><title>2026-09-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 486.44) scale(0.967)"><title>2026-09-07 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 502.89) scale(0.967)"><title>2026-09-08 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 519.33) scale(0.967)"><title>2026-09-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 535.78) scale(0.967)"><title>2026-09-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 552.22) scale(0.967)"><title>2026-09-11 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(227.22 568.67) scale(0.967)"><title>2026-09-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(243.67 470.00) scale(0.967)"><title>2026-09-13 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(243.67 486.44) scale(0.967)"><title>2026-09-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(243.67 502.89) scale(0.967)"><title>2026-09-15 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(243.67 519.33) scale(0.967)"><title>2026-09-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(243.67 535.78) scale(0.967)"><title>2026-09-17 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(243.67 552.22) scale(0.967)"><title>2026-09-18 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(243.67 568.67) scale(0.967)"><title>2026-09-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 470.00) scale(0.967)"><title>2026-09-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 486.44) scale(0.967)"><title>2026-09-21 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 502.89) scale(0.967)"><title>2026-09-22 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 519.33) scale(0.967)"><title>2026-09-23 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 535.78) scale(0.967)"><title>2026-09-24 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 552.22) scale(0.967)"><title>2026-09-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(260.11 568.67) scale(0.967)"><title>2026-09-26 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 470.00) scale(0.967)"><title>2026-09-27 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 486.44) scale(0.967)"><title>2026-09-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 502.89) scale(0.967)"><title>2026-09-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 519.33) scale(0.967)"><title>2026-09-30 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 535.78) scale(0.967)"><title>2026-10-01 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 552.22) scale(0.967)"><title>2026-10-02 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(276.56 568.67) scale(0.967)"><title>2026-10-03 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(293.00 470.00) scale(0.967)"><title>2026-10-04 · 3 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(293.00 486.44) scale(0.967)"><title>2026-10-05 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(293.00 502.89) scale(0.967)"><title>2026-10-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(293.00 519.33) scale(0.967)"><title>2026-10-07 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(293.00 535.78) scale(0.967)"><title>2026-10-08 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(293.00 552.22) scale(0.967)"><title>2026-10-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(293.00 568.67) scale(0.967)"><title>2026-10-10 · 5 contributions</title><g class="bloom" style="animation-delay:-1.04s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(309.44 470.00) scale(0.967)"><title>2026-10-11 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(309.44 486.44) scale(0.967)"><title>2026-10-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(309.44 502.89) scale(0.967)"><title>2026-10-13 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(309.44 519.33) scale(0.967)"><title>2026-10-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(309.44 535.78) scale(0.967)"><title>2026-10-15 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(309.44 552.22) scale(0.967)"><title>2026-10-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(309.44 568.67) scale(0.967)"><title>2026-10-17 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(325.89 470.00) scale(0.967)"><title>2026-10-18 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 486.44) scale(0.967)"><title>2026-10-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 502.89) scale(0.967)"><title>2026-10-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 519.33) scale(0.967)"><title>2026-10-21 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 535.78) scale(0.967)"><title>2026-10-22 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(325.89 552.22) scale(0.967)"><title>2026-10-23 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(325.89 568.67) scale(0.967)"><title>2026-10-24 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(342.33 470.00) scale(0.967)"><title>2026-10-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(342.33 486.44) scale(0.967)"><title>2026-10-26 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(342.33 502.89) scale(0.967)"><title>2026-10-27 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(342.33 519.33) scale(0.967)"><title>2026-10-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(342.33 535.78) scale(0.967)"><title>2026-10-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(342.33 552.22) scale(0.967)"><title>2026-10-30 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(342.33 568.67) scale(0.967)"><title>2026-10-31 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(358.78 470.00) scale(0.967)"><title>2026-11-01 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(358.78 486.44) scale(0.967)"><title>2026-11-02 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(358.78 502.89) scale(0.967)"><title>2026-11-03 · 18 contributions</title><g class="bloom" style="animation-delay:-1.36s"><use href="#day4"/></g></g>
+<g class="tile" transform="translate(358.78 519.33) scale(0.967)"><title>2026-11-04 · 13 contributions</title><g class="bloom" style="animation-delay:-1.36s"><use href="#day4"/></g></g>
+<g class="tile" transform="translate(358.78 535.78) scale(0.967)"><title>2026-11-05 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(358.78 552.22) scale(0.967)"><title>2026-11-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(358.78 568.67) scale(0.967)"><title>2026-11-07 · 10 contributions</title><g class="bloom" style="animation-delay:-1.36s"><use href="#day4"/></g></g>
+<g class="tile" transform="translate(375.22 470.00) scale(0.967)"><title>2026-11-08 · 13 contributions</title><g class="bloom" style="animation-delay:-1.44s"><use href="#day4"/></g></g>
+<g class="tile" transform="translate(375.22 486.44) scale(0.967)"><title>2026-11-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(375.22 502.89) scale(0.967)"><title>2026-11-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(375.22 519.33) scale(0.967)"><title>2026-11-11 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(375.22 535.78) scale(0.967)"><title>2026-11-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(375.22 552.22) scale(0.967)"><title>2026-11-13 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(375.22 568.67) scale(0.967)"><title>2026-11-14 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(391.67 470.00) scale(0.967)"><title>2026-11-15 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(391.67 486.44) scale(0.967)"><title>2026-11-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 502.89) scale(0.967)"><title>2026-11-17 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 519.33) scale(0.967)"><title>2026-11-18 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 535.78) scale(0.967)"><title>2026-11-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 552.22) scale(0.967)"><title>2026-11-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(391.67 568.67) scale(0.967)"><title>2026-11-21 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(408.11 470.00) scale(0.967)"><title>2026-11-22 · 4 contributions</title><g class="bloom" style="animation-delay:-1.60s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(408.11 486.44) scale(0.967)"><title>2026-11-23 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(408.11 502.89) scale(0.967)"><title>2026-11-24 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(408.11 519.33) scale(0.967)"><title>2026-11-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(408.11 535.78) scale(0.967)"><title>2026-11-26 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(408.11 552.22) scale(0.967)"><title>2026-11-27 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(408.11 568.67) scale(0.967)"><title>2026-11-28 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(424.56 470.00) scale(0.967)"><title>2026-11-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(424.56 486.44) scale(0.967)"><title>2026-11-30 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(424.56 502.89) scale(0.967)"><title>2026-12-01 · 3 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(424.56 519.33) scale(0.967)"><title>2026-12-02 · 2 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(424.56 535.78) scale(0.967)"><title>2026-12-03 · 4 contributions</title><g class="bloom" style="animation-delay:-1.68s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(424.56 552.22) scale(0.967)"><title>2026-12-04 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(424.56 568.67) scale(0.967)"><title>2026-12-05 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 470.00) scale(0.967)"><title>2026-12-06 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 486.44) scale(0.967)"><title>2026-12-07 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 502.89) scale(0.967)"><title>2026-12-08 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 519.33) scale(0.967)"><title>2026-12-09 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 535.78) scale(0.967)"><title>2026-12-10 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 552.22) scale(0.967)"><title>2026-12-11 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(441.00 568.67) scale(0.967)"><title>2026-12-12 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 470.00) scale(0.967)"><title>2026-12-13 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 486.44) scale(0.967)"><title>2026-12-14 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 502.89) scale(0.967)"><title>2026-12-15 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 519.33) scale(0.967)"><title>2026-12-16 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 535.78) scale(0.967)"><title>2026-12-17 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 552.22) scale(0.967)"><title>2026-12-18 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(457.44 568.67) scale(0.967)"><title>2026-12-19 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 470.00) scale(0.967)"><title>2026-12-20 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 486.44) scale(0.967)"><title>2026-12-21 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 502.89) scale(0.967)"><title>2026-12-22 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 519.33) scale(0.967)"><title>2026-12-23 · 4 contributions</title><g class="bloom" style="animation-delay:-1.92s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(473.89 535.78) scale(0.967)"><title>2026-12-24 · 4 contributions</title><g class="bloom" style="animation-delay:-1.92s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(473.89 552.22) scale(0.967)"><title>2026-12-25 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(473.89 568.67) scale(0.967)"><title>2026-12-26 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(490.33 470.00) scale(0.967)"><title>2026-12-27 · 1 contribution</title><use href="#day1"/></g>
+<g class="tile" transform="translate(490.33 486.44) scale(0.967)"><title>2026-12-28 · 6 contributions</title><g class="bloom" style="animation-delay:-2.00s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(490.33 502.89) scale(0.967)"><title>2026-12-29 · 0 contributions</title><use href="#day0"/></g>
+<g class="tile" transform="translate(490.33 519.33) scale(0.967)"><title>2026-12-30 · 5 contributions</title><g class="bloom" style="animation-delay:-2.00s"><use href="#day3"/></g></g>
+<g class="tile" transform="translate(490.33 535.78) scale(0.967)"><title>2026-12-31 · 3 contributions</title><use href="#day2"/></g>
+<g class="tile" transform="translate(490.33 552.22) scale(0.967)"><title>2027-01-01 · 15 contributions</title><g class="bloom" style="animation-delay:-2.00s"><use href="#day4"/></g></g>
+<g class="tile" transform="translate(490.33 568.67) scale(0.967)"><title>2027-01-02 · 1 contribution</title><use href="#day1"/></g>
+<path d="M31 590H519" stroke="#31584e" stroke-width="1.5"/>
+<use transform="translate(50 618) scale(1.42)" href="#day0"/>
+<text x="69" y="624" font-size="18" font-weight="600" fill="#d6f3df" text-anchor="start">0</text>
+<use transform="translate(123 618) scale(1.42)" href="#day1"/>
+<text x="142" y="624" font-size="18" font-weight="600" fill="#d6f3df" text-anchor="start">1</text>
+<use transform="translate(196 618) scale(1.42)" href="#day2"/>
+<text x="215" y="624" font-size="18" font-weight="600" fill="#d6f3df" text-anchor="start">2–3</text>
+<use transform="translate(309 618) scale(1.42)" href="#day3"/>
+<text x="328" y="624" font-size="18" font-weight="600" fill="#d6f3df" text-anchor="start">4–9</text>
+<use transform="translate(423 618) scale(1.42)" href="#day4"/>
+<text x="442" y="624" font-size="18" font-weight="600" fill="#d6f3df" text-anchor="start">10+</text>
+<text x="275" y="658" font-size="18" font-weight="550" fill="#bcdbd2" text-anchor="middle">28 Dec 2025 – 2 Jan 2027</text>
+</g>
+<rect x="2" y="2" width="544" height="677" rx="24" fill="none" stroke="#141925" stroke-width="4"/>
+</svg>
