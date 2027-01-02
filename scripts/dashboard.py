@@ -3,6 +3,7 @@
 from datetime import date
 from pathlib import Path
 
+import garden
 from activity import latest
 
 
@@ -109,5 +110,6 @@ if __name__ == "__main__":
     output = HERE.parent / "assets"
     output.mkdir(exist_ok=True)
     for narrow in (False, True):
-        name = "dashboard-mobile.svg" if narrow else "dashboard.svg"
-        (output / name).write_text(render(data, narrow), encoding="utf-8")
+        suffix = "-mobile.svg" if narrow else ".svg"
+        (output / ("dashboard" + suffix)).write_text(render(data, narrow), encoding="utf-8")
+        (output / ("garden" + suffix)).write_text(garden.render(data["year"], narrow), encoding="utf-8")

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 156" width="550" height="156"
+     stroke="#141925" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="daisy">
+      <path d="M0 27Q-1 12 0 0M-1 23Q-13 24 -14 13Q-3 13 -1 23M0 18Q3 10 12 10Q12 18 0 18" fill="#97e642"/>
+      <path d="M0-6C6-20 16-9 8-3C25-3 18 12 7 6C11 20-4 19-3 8C-15 17-20 3-9 1C-23-7-8-15 0-6Z" fill="currentColor"/>
+      <circle r="5" fill="#ffcb2f"/>
+    </g>
+    <g id="leafy">
+      <path d="M0 0Q-26 1-35-22Q-12-24-4-9Q-17-30 0-44Q17-30 7-10Q18-32 32-28Q32-3 0 0" fill="#6ccb73"/>
+      <path d="M0-3L-19-14M0-4V-27M3-3L21-18" fill="none" stroke="#235541" stroke-width="2.2"/>
+    </g>
+    <g id="fence">
+      <path d="M-8 1V-36L0-44L8-36V1Z" fill="#ffdb9b"/>
+      <path d="M-3-29V-18" stroke="#cd9265" stroke-width="2"/>
+    </g>
+    <g id="cloud">
+      <path d="M0 0C-13 0-12-18 6-17C9-38 42-42 49-21Q61-24 66-11C88-14 87 1 75 1Z" fill="#fffdf3" stroke="#769aae" stroke-width="1.9"/>
+    </g>
+    <path id="glint" d="M0-10Q1-1 9 0Q0 2 0 10Q-1 2-9 0Q-1-1 0-10Z" fill="#ffdb42" stroke-width="2"/>
+  </defs>
+  <!-- Sky, sun and rolling hills -->
+  <g class="drift">
+    <use href="#cloud" transform="translate(248 33) scale(.68)"/>
+    <use href="#cloud" transform="translate(492 66) scale(.83)"/>
+  </g>
+  <g transform="translate(427 64) rotate(11)">
+    <path class="sun-rays" d="M0-45V-54M23-39L29-48M40-23L50-30M46 0H56M40 23L50 30M23 39L29 48M0 45V55M-23 39L-29 48M-40 23L-50 30M-45 0H-55M-40-23L-50-30M-23-39L-29-48" fill="none" stroke-width="4"/>
+    <path d="M1-37C50-35 51 38 0 38C-51 38-49-38 1-37Z" fill="#ffcf36" stroke-width="3.5"/>
+    <path d="M-33-9H33M-30-9Q-30 16-10 6Q-6 4-4-9ZM4-9Q5 12 23 6Q29 4 30-9Z" fill="#161c29" stroke-width="4"/>
+    <path d="M-22-4L-26 0M-15-4L-21 2M14-4L10 0M21-4L15 2" stroke="white" stroke-width="2.6"/>
+    <path d="M-9 15Q0 26 10 14" fill="none" stroke-width="3.5"/>
+    <path d="M-25 14L-21 14M21 14L25 14" stroke="#ff8464" stroke-width="6"/>
+  </g>
+  <use href="#cloud" transform="translate(352 101) scale(.62)"/>
+  <path d="M96 150Q205 32 320 120Q394 143 442 107T568 94V161H97Z" fill="#8cda9c" stroke="#295942" stroke-width="2.5"/>
+  <path d="M-9 157Q5 132 95 119T264 155Q364 78 423 119T570 101V170H-9Z" fill="#b5e778" stroke="#295942" stroke-width="2.8"/>
+  <g fill="none" stroke="#45915d" stroke-width="2.4">
+    <path d="M72 131L77 135L82 129M157 127L160 131L166 124M370 119L374 124L377 119M508 99L511 104L516 98"/>
+  </g>
+  <g transform="translate(449 136) rotate(-8)" stroke-width="2.6">
+    <use href="#fence"/><use href="#fence" x="30"/><use href="#fence" x="60"/><use href="#fence" x="90"/>
+    <path d="M-24-24H120V-14H-24Z" fill="#ffd59b"/>
+    <path d="M-1-19H0M29-19H30M59-19H60M89-19H90" stroke-width="3.6"/>
+  </g>
+  <!-- Hand-drawn flight trail and hovering bee -->
+  <path d="M51 66C80 101 131 59 110 41C93 26 76 51 99 66Q131 87 163 58" fill="none" stroke-width="2.5" stroke-dasharray="5 7"/>
+  <g class="hover">
+    <g transform="translate(191 49) rotate(-18)">
+      <g class="wings" fill="#fffefa" stroke-width="2.6">
+        <path d="M-4-8C-38-18-14-43-4-12C-4-43 19-28 1-9Z"/>
+      </g>
+      <path d="M-15-3L-24 0L-15 4M12-9Q11-17 17-18M16-6Q22-13 25-11" fill="none" stroke-width="2.4"/>
+      <path d="M-17 0C-17-17 19-18 19 0C19 19-17 17-17 0Z" fill="#ffd246"/>
+      <path d="M-10-9Q-14 1-9 10M0-11Q-5 0 0 12" fill="none" stroke-width="5"/>
+      <circle cx="11" cy="-2" r="2.2" stroke="none" fill="#111722"/>
+      <circle cx="9" cy="4" r="3" fill="#ff765d" stroke="none"/>
+    </g>
+  </g>
+  <use href="#glint" x="39" y="32"/><use href="#glint" transform="translate(223 83) scale(.7)"/>
+  <use href="#glint" transform="translate(347 44) scale(.78)"/>
+  <!-- Curious cat peeking over the edge -->
+  <g transform="translate(280 116)">
+    <g class="peek">
+      <path d="M-60 29Q-68 7-56-13L-54-55Q-52-64-44-58L-21-40Q0-45 20-40L47-59Q53-63 54-54L55-13Q69 12 53 34L-57 36Z" fill="#232735" stroke-width="4"/>
+      <path d="M-45-45L-45-24L-31-34ZM44-45L44-24L31-34Z" fill="#ffafad" stroke="none"/>
+      <g class="blink" stroke-width="2.3">
+        <ellipse cx="-23" cy="-7" rx="15" ry="17" fill="#fffcdf"/>
+        <ellipse cx="23" cy="-7" rx="15" ry="17" fill="#fffcdf"/>
+        <g fill="#11131b" stroke="none">
+          <ellipse cx="-28" cy="-10" rx="7.4" ry="10.8"/><ellipse cx="18" cy="-10" rx="7.4" ry="10.8"/>
+          <circle cx="-30" cy="-14" r="2.5" fill="white"/><circle cx="16" cy="-14" r="2.5" fill="white"/>
+        </g>
+      </g>
+      <path d="M-5 6H5L0 11Z" fill="#ffafb1" stroke="#ffafb1" stroke-width="2"/>
+      <path d="M0 11Q-4 19-11 13M0 11Q4 19 11 13M-47 4L-72-2M-48 11L-73 14M47 4L70-3M48 11L74 14" fill="none" stroke="#fff5dc" stroke-width="2.6"/>
+      <path d="M-36 11L-32 10M36 11L32 10" stroke="#ffafa6" stroke-width="5"/>
+    </g>
+  </g>
+  <use href="#leafy" transform="translate(32 154) scale(.66)"/>
+  <use href="#leafy" transform="translate(163 150) scale(.94)"/>
+  <use href="#leafy" transform="translate(372 153) scale(.68)"/>
+  <use href="#leafy" transform="translate(466 153) scale(.86)"/>
+  <use href="#leafy" transform="translate(525 156) scale(1.1)"/>
+  <use href="#daisy" transform="translate(104 116) rotate(-10) scale(.94)" color="#fffdf5"/>
+  <use href="#daisy" transform="translate(192 122) rotate(9) scale(.78)" color="#ff88a8"/>
+  <use href="#daisy" transform="translate(412 123) rotate(-7) scale(.9)" color="#fffdfa"/>
+  <use href="#daisy" transform="translate(492 110) rotate(4) scale(1.1)" color="#ff8c9f"/>
+</svg>

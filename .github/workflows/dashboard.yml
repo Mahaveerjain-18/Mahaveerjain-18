@@ -29,7 +29,7 @@ jobs:
 
       - name: Publish the charts on their own branch
         run: |
-          mv assets/dashboard{,-mobile}.svg "$RUNNER_TEMP/"
+          mv assets/{dashboard,garden}{,-mobile}.svg "$RUNNER_TEMP/"
           branch=$(git ls-remote --heads origin refs/heads/dashboard)
           if [ -n "$branch" ]; then
             git fetch --depth=1 origin refs/heads/dashboard
@@ -37,8 +37,8 @@ jobs:
           else
             git switch --orphan dashboard
           fi
-          mv "$RUNNER_TEMP"/dashboard{,-mobile}.svg .
-          git add -- dashboard.svg dashboard-mobile.svg
+          mv "$RUNNER_TEMP"/{dashboard,garden}{,-mobile}.svg .
+          git add -- {dashboard,garden}{,-mobile}.svg
           if git diff --cached --quiet; then
             exit 0
           fi

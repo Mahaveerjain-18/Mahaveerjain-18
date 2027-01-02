@@ -3,3 +3,4 @@ __pycache__/
 
 # Published by Actions on the dashboard branch
 assets/dashboard*.svg
+assets/garden*.svg

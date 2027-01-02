@@ -4,15 +4,20 @@ for publication because the contribution calendar reflects viewer access.
 
 import json
 import subprocess
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta
 
 
 QUERY = """
-query($from: DateTime!, $to: DateTime!) {
+query {
   user(login: "Mahaveerjain-18") {
     repositories(first: 1, ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
-    contributionsCollection(from: $from, to: $to) {
-      contributionCalendar { weeks { contributionDays { date contributionCount } } }
+    contributionsCollection {
+      startedAt
+      endedAt
+      contributionCalendar {
+        totalContributions
+        weeks { firstDay contributionDays { date contributionCount } }
+      }
     }
   }
   prs: search(type: ISSUE, first: 1, query: "author:Mahaveerjain-18 is:pr is:public") {
@@ -26,28 +31,38 @@ query($from: DateTime!, $to: DateTime!) {
 
 
 def latest():
-    """Return public repository and PR counts plus 84 days of calendar activity."""
-    today = datetime.now(timezone.utc).date()
-    start = today - timedelta(days=83)
+    """Return public metrics, GitHub's rolling profile year and the last 12 weeks."""
     response = json.loads(subprocess.check_output([
         "gh", "api", "graphql", "-f", f"query={QUERY}",
-        "-f", f"from={start}T00:00:00Z", "-f", f"to={today}T23:59:59Z",
     ], timeout=60))
     if response.get("errors") or not response.get("data"):
         raise RuntimeError("GitHub returned an incomplete activity response")
 
     data = response["data"]
     user = data["user"]
-    calendar = user["contributionsCollection"]["contributionCalendar"]
-    days = sorted(
+    collection = user["contributionsCollection"]
+    calendar = collection["contributionCalendar"]
+    year = sorted(
         (day["date"], day["contributionCount"])
         for week in calendar["weeks"] for day in week["contributionDays"]
     )
-    if [date for date, _ in days] != [str(start + timedelta(days=i)) for i in range(84)]:
-        raise RuntimeError("Expected 84 consecutive GitHub contribution dates")
+    # GitHub aligns the graph to Sunday in the profile's local time. The UTC
+    # timestamps may fall on different dates. Round the span to allow for DST.
+    span = datetime.fromisoformat(collection["endedAt"]) - datetime.fromisoformat(collection["startedAt"])
+    if len(year) < 52 * 7 or len(year) != round(span / timedelta(days=1)):
+        raise RuntimeError("Incomplete GitHub contribution calendar")
+    start = date.fromisoformat(calendar["weeks"][0]["firstDay"])
+    if start.weekday() != 6:
+        raise RuntimeError("Expected a Sunday-aligned GitHub calendar")
+    for i, (iso, count) in enumerate(year):
+        if iso != str(start + timedelta(days=i)) or type(count) is not int or count < 0:
+            raise RuntimeError("Invalid GitHub contribution date or count")
+    if sum(count for _, count in year) != calendar["totalContributions"]:
+        raise RuntimeError("Daily counts do not match GitHub's contribution total")
     return {
         "repos": user["repositories"]["totalCount"],
         "prs": data["prs"]["issueCount"],
         "merged": data["merged"]["issueCount"],
-        "days": days,
+        "days": year[-84:],
+        "year": year,
     }

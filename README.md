@@ -20,6 +20,12 @@
   </picture>
 </a>
 
+<p>
+  <a href="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/dashboard/garden.svg"><picture>
+    <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/dashboard/garden-mobile.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/Mahaveerjain-18/Mahaveerjain-18/dashboard/garden.svg" alt="Contribution garden for the past year. Sprouts mark days with 1 to 3 contributions, yellow flowers 4 to 9, and pink flowers 10 or more. Open the full calendar for daily counts."></picture></a>
+</p>
+
 <p align="center"><img width="284" src="./assets/projects.png" alt="Featured projects"></p>
 
 <p align="center">
